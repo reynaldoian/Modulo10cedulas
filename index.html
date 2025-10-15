@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validación de Cédula (Módulo 10)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Validador de Cédula Dominicana</h1>
+        
+        <div class="form-group">
+            <label for="cedulaInput">Introduce la Cédula:</label>
+            <input type="text" id="cedulaInput" placeholder="Ej: 001-0000001-2" maxlength="13">
+        </div>
+        
+        <button onclick="validar()">Validar Cédula</button>
+        
+        <div id="resultado" class="esperando">Esperando entrada...</div>
+        
+        <div class="info">
+            <h3>Formato esperado:</h3>
+            <p>La cédula debe tener el formato: 000-0000000-0 (11 dígitos en total)</p>
+        </div>
+    </div>
+  
+    <footer>
+        <p>Desarrollado por <strong>Reynaldo Rodríguez</strong></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
